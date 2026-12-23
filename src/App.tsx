@@ -180,7 +180,7 @@ export default function App() {
         </section>
 
         <section id="proces" aria-labelledby="proces-title" className={`${wrapper} py-16 sm:py-20 lg:py-23`}>
-          <div className="grid items-end gap-5 lg:grid-cols-[1fr_.54fr] lg:gap-12">
+          <div data-aos="fade-up" className="grid items-end gap-5 lg:grid-cols-[1fr_.54fr] lg:gap-12">
             <div>
               <div className="text-moss"><Eyebrow>Kako radimo</Eyebrow></div>
               <h2 id="proces-title" className="mt-5 font-display text-[clamp(2.7rem,5vw,4.7rem)] leading-[.99] tracking-[-.045em]">Put do trajne promene.</h2>
@@ -188,14 +188,14 @@ export default function App() {
             <p className="max-w-[45ch] text-base leading-relaxed text-muted">Od razumevanja poslovnog konteksta i definisanja željene promene do individualnog rada, redovnog praćenja i merljive poslovne koristi.</p>
           </div>
           <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {steps.map(({ icon, label, title, text }) => <li key={title} className="rounded-[3px] border border-line bg-[#faf8f2] p-6">
+            {steps.map(({ icon, label, title, text }, index) => <li key={title} data-aos="fade-up" data-aos-delay={index * 100} className="rounded-[3px] border border-line bg-[#faf8f2] p-6">
               <span className="grid size-11 place-items-center rounded-full bg-sand text-moss"><Icon name={icon} size={22} /></span>
               <p className="mt-6 text-sm font-extrabold text-moss">{label}</p>
               <h3 className="mt-2 font-display text-[1.8rem] leading-none tracking-[-.025em]">{title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">{text}</p>
             </li>)}
           </ol>
-          <aside className="mt-5 flex items-start gap-4 rounded-[3px] border-l-2 border-gold bg-sand px-5 py-4 sm:px-6">
+          <aside data-aos="fade-up" className="mt-5 flex items-start gap-4 rounded-[3px] border-l-2 border-gold bg-sand px-5 py-4 sm:px-6">
             <div className="mt-0.5 text-moss"><Icon name="chart" /></div>
             <p className="max-w-[85ch] text-sm leading-relaxed text-muted"><strong className="text-forest">Na mesečnom nivou:</strong> Sa vlasnikom se analiziraju ostvareni rezultati, napredak menadžera i tima, kao i prepreke koje zahtevaju dodatnu pažnju.</p>
           </aside>
@@ -204,12 +204,12 @@ export default function App() {
         <section id="za-koga" aria-labelledby="za-koga-title" className="border-t border-line bg-[#f1eee4]">
           <div className={`${wrapper} grid gap-8 py-14 sm:py-18 lg:grid-cols-[.72fr_1.28fr] lg:gap-12`}>
             <div>
-              <div className="text-moss"><Eyebrow>Za koga je koučing</Eyebrow></div>
+              <div data-aos="fade-right"><div className="text-moss"><Eyebrow>Za koga je koučing</Eyebrow></div>
               <h2 id="za-koga-title" className="mt-5 max-w-[16ch] font-display text-[clamp(2.65rem,4.4vw,4.1rem)] leading-[.98] tracking-[-.045em]">Jedan cilj kompanije, individualni pristup.</h2>
-            </div>
+            </div></div>
             <div className="grid gap-4 sm:grid-cols-2">
-              {audiences.map(({ title, icon, text, question }) => (
-                <article key={title} className="flex flex-col rounded-[3px] border border-line bg-paper p-5 sm:p-6">
+              {audiences.map(({ title, icon, text, question }, index) => (
+                <article key={title} data-aos="fade-up" data-aos-delay={index * 100} className="flex flex-col rounded-[3px] border border-line bg-paper p-5 sm:p-6">
                   <div className="mb-4 text-moss"><Icon name={icon} size={23} /></div>
                   <h3 className="font-display text-[1.75rem] leading-none tracking-[-.025em]">{title}</h3>
                   <p className="mt-3 mb-3 flex-1 text-sm leading-relaxed text-muted">{text}</p>
@@ -222,12 +222,12 @@ export default function App() {
 
         <section id="koristi" aria-labelledby="koristi-title" className="bg-forest text-paper">
           <div className={`${wrapper} py-16 sm:py-20`}>
-            <div className="text-[#e3c394]"><Eyebrow>Poslovna transformacija</Eyebrow></div>
-            <h2 id="koristi-title" className="mt-5 max-w-[23ch] font-display text-[clamp(2.8rem,5.3vw,5.1rem)] leading-[.98] tracking-[-.045em]">Nije u pitanju 12 razgovora mesečno.</h2>
+            <div data-aos="fade-up" className="text-[#e3c394]"><Eyebrow>Poslovna transformacija</Eyebrow></div>
+            <h2 data-aos="fade-up" id="koristi-title" className="mt-5 max-w-[23ch] font-display text-[clamp(2.8rem,5.3vw,5.1rem)] leading-[.98] tracking-[-.045em]">Nije u pitanju 12 razgovora mesečno.</h2>
             <p className="mt-5 max-w-[76ch] leading-relaxed text-[#e0dfd3]">U pitanju je proces poslovne transformacije. Individualne sesije su alat. Suština je promena koja se vidi u svakodnevnom radu i postaje deo načina na koji kompanija posluje.</p>
             <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:gap-16">
               {benefits.map(({ title, intro, items }) => (
-                <article key={title}>
+                <article key={title} data-aos="fade-up">
                   <h3 className="font-display text-3xl">{title}</h3>
                   <p className="mt-2 mb-5 text-sm leading-relaxed text-[#e0dfd3]">{intro}</p>
                   <ul>
@@ -241,11 +241,11 @@ export default function App() {
         </section>
 
         <section id="o-nama" aria-labelledby="o-nama-title" className={`${wrapper} grid items-center gap-9 py-16 sm:py-20 lg:grid-cols-2 lg:gap-[8%] lg:py-24`}>
-          <figure>
+          <figure data-aos="fade-right">
             <div className="aspect-[1.45] overflow-hidden rounded-t-[3px] bg-sand"><Photo src="/images/team.webp" alt="Ilustrativna fotografija: poslovni tim razgovara oko stola" /></div>
             <figcaption className="flex min-h-11 items-center justify-between gap-3 border-x border-b border-line px-4 text-sm font-bold text-moss"><span>Ljudi u središtu poslovanja</span><span aria-hidden="true">02 / 02</span></figcaption>
           </figure>
-          <div>
+          <div data-aos="fade-up">
             <div className="text-moss"><Eyebrow>Business Architects</Eyebrow></div>
             <h2 id="o-nama-title" className="mt-5 font-display text-[clamp(2.7rem,4.5vw,4.35rem)] leading-[.99] tracking-[-.045em]">Tri kompetencije. <em className="font-normal text-moss">Jedan integrisan pristup.</em></h2>
             <p className="mt-5 text-base leading-relaxed text-muted">Poslovno iskustvo daje razumevanje konteksta. Poslovna psihologija daje razumevanje ljudi. Koučing daje metodologiju za razvoj i promenu.</p>
@@ -253,7 +253,7 @@ export default function App() {
               {expertise.map(([title, text]) => <div key={title} className="py-3"><dt className="font-extrabold">{title}</dt><dd className="mt-1 text-sm leading-relaxed text-muted">{text}</dd></div>)}
             </dl>
           </div>
-          <div className="grid gap-7 border-t border-line pt-7 lg:col-span-2 lg:grid-cols-2 lg:gap-12">
+          <div data-aos="fade-up" className="grid gap-7 border-t border-line pt-7 lg:col-span-2 lg:grid-cols-2 lg:gap-12">
             <div>
               <h3 className="font-display text-3xl">Moje iskustvo i obrazovanje</h3>
               <p className="mt-3 leading-relaxed text-muted">Diplomirani sam ekonomista i master poslovne psihologije. Tokom karijere neposredno sam radila na razvoju prodajnih funkcija, unapređenju rezultata i upravljanju ljudima. Dodatno sam se usavršavala u koučingu, ličnom i poslovnom komuniciranju kroz Ultra Coaching Academy Olivere Ptice.</p>
@@ -275,7 +275,7 @@ export default function App() {
               <button type="button" className={`${primary} mt-6`} onClick={() => openInquiry()}>Pošaljite upit <Icon name="diagonal" size={17} /></button>
               <p className="mt-3 text-sm leading-relaxed text-muted">Slanje upita preko sajta još nije dostupno.</p>
             </div>
-            <div className="rounded-[3px] border border-line bg-paper p-5 sm:p-7">
+            <div data-aos="fade-up" className="rounded-[3px] border border-line bg-paper p-5 sm:p-7">
               <h3 className="font-display text-[1.75rem] leading-none tracking-[-.025em]">Četiri pitanja za razmišljanje</h3>
               <ol className="mt-4">
                 {conversation.map(([title, text, purpose], index) => (
@@ -294,7 +294,7 @@ export default function App() {
               <div className="text-moss"><Eyebrow>Podaci o firmi</Eyebrow></div>
               <h2 id="kontakt-title" className="mt-5 font-display text-[clamp(2.6rem,5vw,4.5rem)] leading-none tracking-[-.045em]">Kontakt</h2>
             </div>
-            <dl className="grid gap-x-7 gap-y-5 rounded-[3px] border border-line bg-sand p-5 sm:grid-cols-2 sm:p-7">
+            <dl data-aos="fade-up" className="grid gap-x-7 gap-y-5 rounded-[3px] border border-line bg-sand p-5 sm:grid-cols-2 sm:p-7">
               {contactDetails.map(({ label, value }) => (
                 <div key={label} className="min-w-0 border-b border-line pb-3">
                   <dt className="text-sm font-extrabold text-moss">{label}</dt>
