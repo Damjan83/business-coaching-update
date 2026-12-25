@@ -5,7 +5,7 @@ const nav = [
   ['Proces', '#proces'],
   ['Za koga je', '#za-koga'],
   ['Koristi', '#koristi'],
-  ['O nama', '#o-nama'],
+  ['O meni', '#o-nama'],
   ['Kontakt', '#kontakt'],
 ]
 
