@@ -60,7 +60,7 @@ const steps: { icon: keyof typeof icons; label: string; title: string; text: str
   { icon: 'target', label: 'Definisanje pravca', title: 'Sve počinje od cilja kompanije', text: 'Proces počinje razgovorom sa vlasnikom kompanije, tokom kojeg se definiše glavni poslovni cilj i ključne promene koje je potrebno ostvariti. Jasno definisan cilj usmerava ceo program rada.' },
   { icon: 'sessions', label: 'Personalizovan program', title: 'Rad prilagođen ljudima i njihovim ulogama', text: 'Na osnovu cilja kompanije kreira se personalizovan program rada sa vlasnikom i menadžerima, uz individualne koučing sesije prilagođene njihovim ulogama, izazovima i razvojnim potrebama.' },
   { icon: 'chart', label: 'Kontinuitet i praćenje', title: 'Promena se primenjuje u svakodnevnom radu', text: 'Tokom programa održava se unapred definisan broj individualnih sesija nedeljno. Fokus je na konkretnim situacijama, promeni načina razmišljanja i ponašanja i primeni novih pristupa u svakodnevnom radu.' },
-  { icon: 'change', label: 'Rezultati i poslovna korist', title: 'Uspeh se meri trajnom promenom', text: 'Program se kontinuirano prilagođava potrebama kompanije. Uspeh se meri ne samo ostvarenjem postavljenih ciljeva već i trajno usvojenim promenama u ponašanju, načinu upravljanja i poslovnoj kulturi.' },
+  { icon: 'change', label: 'Rezultati i poslovna korist', title: 'Uspeh se meri trajnom promenom', text: 'Program se kontinuirano prilagođava potrebama kompanije. Uspeh se meri ne samo ostvarenjem ciljeva koje smo postavili već i trajno usvojenim promenama u ponašanju, načinu upravljanja i poslovnoj kulturi.' },
 ]
 
 const foundations: { icon: keyof typeof icons; text: string }[] = [
@@ -79,8 +79,8 @@ const benefits = [
   { title: 'Razvoj koji zaposleni nosi sa sobom', intro: 'Lična kompetencija koja se prenosi na svaki budući izazov.', items: [
     ['Veća sigurnost u ulozi', 'Jasnije razumevanje sopstvene odgovornosti, prioriteta i doprinosa.'],
     ['Bolje donošenje odluka', 'Sposobnost sagledavanja situacije, izbora pristupa i preuzimanja odgovornosti.'],
-    ['Razvijene komunikacione veštine', 'Konstruktivniji razgovori, davanje povratne informacije i rešavanje konflikata.'],
-    ['Samostalnost i inicijativa', 'Veća sposobnost da se izazovi rešavaju bez stalnog oslanjanja na druge.'],
+    ['Razvijene komunikacione veštine', 'Umeće poslovnog pregovaranja i akvizicije novih klijenata, davanje povratne informacije i postavljanje granica.'],
+    ['Samostalnost i inicijativa', 'Veća samostalnost u rešavanju prepreka i donošenju novih poslova, bez oslanjanja na druge (razvoj preduzimljivosti, akvizicije i inovativnosti).'],
   ] },
 ]
 
@@ -158,7 +158,7 @@ export default function App() {
               Personalizovani<br className="hidden sm:block" /> <em className="font-normal text-moss">poslovni koučing</em>
             </h1>
             <p className="mt-5 text-sm font-extrabold text-moss">Strukturisan proces · Jasni ciljevi · Trajna promena</p>
-            <p className="mt-4 max-w-[55ch] text-base leading-[1.75] text-muted sm:text-[17px]">Poslovni koučing je strukturisan proces usmeren na rešavanje konkretnih poslovnih problema i ostvarivanje jasno definisanih ciljeva kompanije, kroz trajnu promenu neželjenih u željena poslovna ponašanja i izgradnju željene poslovne kulture.</p>
+            <p className="mt-4 max-w-[55ch] text-base leading-[1.75] text-muted sm:text-[17px]">Poslovni koučing je strukturisan proces usmeren na rešavanje konkretnih poslovnih problema i ostvarivanje jasno definisanih ciljeva kompanije, kroz trajnu promenu neželjenih u željena poslovna ponašanja i izgradnju održive poslovne kulture.</p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
               <a className={primary} href="#razgovor">Uvodni razgovor <Icon name="diagonal" size={17} /></a>
               <a className={secondary} href="#proces">Kako radimo <Icon name="down" size={16} /></a>
@@ -256,7 +256,7 @@ export default function App() {
           <div data-aos="fade-up" className="grid gap-7 border-t border-line pt-7 lg:col-span-2 lg:grid-cols-2 lg:gap-12">
             <div>
               <h3 className="font-display text-3xl">Moje iskustvo i obrazovanje</h3>
-              <p className="mt-3 leading-relaxed text-muted">Diplomirani sam ekonomista i master poslovne psihologije. Tokom karijere neposredno sam radila na razvoju prodajnih funkcija, unapređenju rezultata i upravljanju ljudima. Dodatno sam se usavršavala u koučingu, ličnom i poslovnom komuniciranju kroz Ultra Coaching Academy Olivere Ptice.</p>
+              <p className="mt-3 leading-relaxed text-muted">Diplomirani sam ekonomista i master poslovne psihologije. Tokom karijere neposredno sam radila na razvoju prodajnih funkcija, unapređenju rezultata i upravljanju ljudima. Dodatno sam se usavršavala u koučingu, ličnoj i poslovnoj komunikaciji kroz Ultra Coaching Academy Olivere Ptice.</p>
               <p className="mt-3 leading-relaxed text-muted">Ne nudim samo niz pojedinačnih razgovora, već strukturisan proces poslovne i lične transformacije. Cilj je trajna promena načina na koji vlasnik vodi sebe, ljude i poslovanje — jer održiv rast počinje razvojem ljudi koji vode kompaniju.</p>
             </div>
             <div>
