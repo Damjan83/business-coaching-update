@@ -36,12 +36,8 @@ function Icon({ name, size = 20 }: { name: keyof typeof icons; size?: number }) 
 }
 
 function Brand() {
-  return <a href="#vrh" className="inline-flex min-h-11 items-center gap-3" aria-label="Business Architects — početak">
-    <svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40" fill="none" className="shrink-0">
-      <rect x="1" y="1" width="38" height="38" rx="2" fill="currentColor" />
-      <path d="m8.5 29 9-18 9 18m-14.6-6.9h11.2M22 18l3.5-7 9 18m-10.8-7h7.3" stroke="#E3C394" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-    <span className="text-[15px] leading-[1.05] font-extrabold tracking-[-.04em]">Business<br />Architects</span>
+  return <a href="#vrh" className="inline-flex min-h-11 items-center" aria-label="Poslovni Iskorak — početak">
+    <img src="/images/poslovni-iskorak-logo.png" alt="Poslovni Iskorak" width="230" height="58" className="h-auto w-[min(230px,42vw)]" />
   </a>
 }
 
@@ -308,7 +304,7 @@ export default function App() {
 
       <footer className={`${wrapper} flex flex-wrap items-center justify-between gap-x-9 gap-y-5 py-8`}>
         <Brand />
-        <p className="text-sm text-muted">© {new Date().getFullYear()} Business Architects</p>
+        <p className="text-sm text-muted">© {new Date().getFullYear()} Poslovni Iskorak</p>
         <a className={secondary} href="#vrh">Na vrh <Icon name="diagonal" size={16} /></a>
       </footer>
 
